@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and reports
+database.db
+attendance.xlsx
+
+# User uploads / Images (keep directory structure but ignore specific uploaded files)
+images/*
+!images/.gitkeep
+
+# Environments
+.venv/
+venv/
+ENV/
+env/
+
+# OS-specific
+Thumbs.db
+Desktop.ini

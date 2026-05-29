@@ -1,0 +1,5 @@
+opencv-contrib-python
+flask
+numpy
+pandas
+openpyxl
